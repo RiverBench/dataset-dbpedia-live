@@ -73,8 +73,8 @@ The dataset was extensively cleaned to fix or remove bad IRIs, bad Unicode, and 
         rdfs:comment "Each element corresponds to a batch of recent changes from Wikipedia. The size of the batch may have been influenced by the traffic on Wikipedia, the load on the system, and other factors, so the element sizes are irregular."@en
     ] ;
     rb:conformsToRdf11 true ;
-    rb:conformsToRdfStarDraft_20211217 true ;
+    rb:conformsToRdf12 true ;
     rb:usesGeneralizedRdfDatasets false ;
     rb:usesGeneralizedTriples false ;
-    rb:usesRdfStar false ;
+    rb:usesTripleTerms false ;
 .
